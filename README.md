@@ -1,5 +1,9 @@
 # The Tidekeeper's Lantern Room
 
+[![make.fun](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
+![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/karmilanerila/escape-room-v1/rank.svg)
+![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/karmilanerila/escape-room-v1/reward.svg)
+
 An escape room in a single frame: a tidekeeper's lantern room at night, locked
 three ways, with the tide pressing on the porthole glass.
 
